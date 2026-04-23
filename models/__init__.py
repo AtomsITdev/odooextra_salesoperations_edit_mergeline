@@ -1,0 +1,6 @@
+# -*- coding: utf-8 -*-
+
+from . import sale_order
+from . import res_config_setting
+from . import account_move
+
